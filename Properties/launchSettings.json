@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "OrderManagementApp": {
+      "commandName": "Project",
+      "console": true
+    }
+  }
+}
